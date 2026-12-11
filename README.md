@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+fast%2C+clean+UIs+with+React+%26+Next.js;Currently+learning+Go+%26+DevOps;TypeScript+all+the+things;Always+tinkering+with+something+new+%E2%9C%A8)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+fast%2C+clean+UIs+with+React+%26+Next.js;Currently+learning+Go+%26+DevOps;TypeScript+all+the+things;Always+tinkering+with+something+new)](https://git.io/typing-svg)
 
 <a href="https://ilhamya.dev"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/ilhamyusufalghani/"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn" /></a>
@@ -13,56 +13,43 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7AA2F7,100:1a1b27&height=2" />
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
+## About
 
-### 🧑‍💻 About Me
+Frontend developer based in Yogyakarta, Indonesia. I build interfaces with React, Next.js and TypeScript, and I like them fast and finished, down to the small details. Lately I've been working further down the stack with Node.js and NestJS, and learning Go and DevOps on the side. Off the clock, I distro-hop more than I should.
 
-I'm a frontend developer from **Yogyakarta, Indonesia** who loves turning ideas into fast, polished interfaces. Most days you'll find me in **React**, **Next.js** and **TypeScript**, and lately I've been stepping into the backend with **Node.js** and **NestJS**, while learning **Go** and **DevOps**.
-
-```ts
-const ilham = {
-  role: "Frontend Developer",
-  location: "Yogyakarta, ID",
-  focus: ["React", "Next.js", "TypeScript"],
-  learning: ["Go", "DevOps", "NestJS"],
-  funFact: "I distro-hop more than I should 🐧",
-};
-```
-
-</td>
-<td width="42%" valign="top">
-
-### ⚡ Right Now
-
-- 🔭 Building web apps with **Next.js**
-- 🌱 Learning **Go** and **DevOps**
-- 🤖 Exploring **AI-assisted dev workflows**
-- 💬 Ask me about **React, UI, DX**
-- 🕒 Working in **GMT+7**
-
-</td>
-</tr>
+<table>
+  <tr><td><b>Role</b></td><td>Frontend Developer</td></tr>
+  <tr><td><b>Based in</b></td><td>Yogyakarta, Indonesia &middot; GMT+7</td></tr>
+  <tr><td><b>Works with</b></td><td>React, Next.js, TypeScript</td></tr>
+  <tr><td><b>Learning</b></td><td>Go, DevOps, NestJS</td></tr>
+  <tr><td><b>Ask me about</b></td><td>React, UI engineering, developer experience</td></tr>
 </table>
+
+## Now
+
+<sub>What I'm focused on this season</sub>
+
+- Building web apps with Next.js
+- Learning Go and getting hands-on with DevOps
+- Working AI-assisted tools into my day-to-day development
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7AA2F7,100:1a1b27&height=2" />
 
-<h2 align="center">🛠️ Tech Stack</h2>
+## Tech Stack
 
 <div align="center">
 
 <table>
   <tr>
-    <td align="center" width="160"><b>🎨 Frontend</b></td>
+    <td align="center" width="160"><b>Frontend</b></td>
     <td><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,vue,nuxtjs,tailwind,wordpress&theme=dark" alt="Frontend stack" /></td>
   </tr>
   <tr>
-    <td align="center"><b>🗄️ Backend & Data</b></td>
+    <td align="center"><b>Backend &amp; Data</b></td>
     <td><img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,mongodb,prisma,supabase&theme=dark" alt="Backend stack" /></td>
   </tr>
   <tr>
-    <td align="center"><b>🧰 Tools & Deploy</b></td>
+    <td align="center"><b>Tools &amp; Deploy</b></td>
     <td><img src="https://skillicons.dev/icons?i=git,docker,vercel,figma,linux,vscode&theme=dark" alt="Tools" /></td>
   </tr>
 </table>
@@ -71,7 +58,7 @@ const ilham = {
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:1a1b27,50:7AA2F7,100:1a1b27&height=2" />
 
-<h2 align="center">🔥 Contribution Streak</h2>
+## Contribution Streak
 
 <div align="center">
 
